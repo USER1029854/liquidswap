@@ -1,0 +1,18 @@
+{
+  "target": "LiquidSwap v1 (Liquidity Book), Aptos mainnet",
+  "code_module_address": "0x54cb0bb2c18564b86e34539b9f89cfe1186e39d89fce54e1cd007b8e61673a85",
+  "pool_resource_account": "0xa0d8702b7c696d989675cd2f894f44e79361531cff115c0063390922f5463883",
+  "pool_audited": "Pool<0xf22bede..::asset::USDC, 0xf22bede..::asset::USDT, bin_steps::X5>",
+  "claims": {
+    "deployment_binding": ["evidence/deployment/decompiled/pool.mv.move", "evidence/deployment/decompiled/router.mv.move", "evidence/deployment/decompiled/bin_helper.mv.move", "evidence/deployment/decompiled/fees_helper.mv.move", "evidence/deployment/bytecode/pool.mv"],
+    "composition_fee_floors_to_zero": ["evidence/deployment/decompiled/fees_helper.mv.move"],
+    "reblock_skipped_when_fee_zero": ["evidence/deployment/decompiled/pool.mv.move"],
+    "router_returns_refund_pool_consumes_raw": ["evidence/deployment/decompiled/router.mv.move", "evidence/deployment/decompiled/pool.mv.move"],
+    "finding_view_calls_reproduce": ["evidence/deployment/live/view_shares_findingargs.json", "evidence/deployment/live/view_burn_findingargs.json"],
+    "live_pool_state_matches_finding": ["evidence/deployment/live/bin_8388611.json", "evidence/deployment/live/pool_reserves.json", "evidence/deployment/live/active_bin_id.json", "evidence/deployment/live/pinned_head.json"],
+    "deposit_sweep_1unit_zero_shares": ["evidence/deployment/live/sweep_shares.txt"],
+    "swap_rate_parity_no_advantage": ["evidence/deployment/live/swap_25_false.json", "evidence/deployment/live/swap_25_true.json"],
+    "roundtrip_net_nonpositive": ["evidence/model/verify_roundtrip.py", "evidence/model/fuzz.py", "evidence/model/model.py"]
+  },
+  "verdict": "F-1 REFUTED (false positive): round trip is a net loss, no beneficiary; $0 at risk from this path."
+}

@@ -1,0 +1,8 @@
+ay=1 shares_effX_effY=["0","0","1"]
+ay=2 shares_effX_effY=["1","0","0"]
+ay=5 shares_effX_effY=["4","0","0"]
+ay=24 shares_effX_effY=["23","0","0"]
+ay=25 shares_effX_effY=["24","0","0"]
+ay=26 shares_effX_effY=["24","0","1"]
+ay=50 shares_effX_effY=["48","0","0"]
+ay=100 shares_effX_effY=["96","0","0"]
